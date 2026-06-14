@@ -1,0 +1,22 @@
+{
+  "project_name": "IPL Sentiment Analysis Pipeline",
+  "student_name": "YOUR NAME",
+
+  "selected_vectorizer": "TFIDF Character N-Grams",
+
+  "selected_classifier": "Logistic Regression",
+
+  "evaluation_metric": "Weighted F1",
+
+  "custom_features": [
+    "positive ratio",
+    "negative ratio",
+    "emoji count",
+    "question marks",
+    "hashtags",
+    "cricket positive score",
+    "cricket negative score"
+  ],
+
+  "hypothesis": "Character TF-IDF combined with Logistic Regression performs best on noisy IPL social media text."
+}
